@@ -5,7 +5,7 @@ A simple Full-Stack application that fetches user data from an external API thro
 ---
 
 ## Tech Stack
-Frontend: HTML, CSS (Flexbox), JavaScript (Fetch API)
+Frontend: HTML, CSS, JavaScript (Fetch API)
 Backend: Node.js, Express, Axios, Dotenv, CORS
 
 ---

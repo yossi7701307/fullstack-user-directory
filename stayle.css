@@ -17,9 +17,28 @@ ul {
   align-items: center;
 }
 
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px; 
+}
+
 li {
-  padding: 5px 0;
-  font-size: 18px;
-  text-align: right;
-  width: 200px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+    text-align: center;
+    font-size: 18px;
+    color: #333;
+    font-weight: bold;
+    transition: transform 0.2s ease; 
+}
+
+li:hover {
+    transform: translateY(-5px);
 }

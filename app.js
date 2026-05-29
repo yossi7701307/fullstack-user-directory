@@ -8,6 +8,7 @@ fetch(url)
     return response.json();
   })
   .then((users) => {
+    ulElement.innerHTML = '';
     users.forEach((user) => {
       const li = document.createElement("li");
       li.textContent = user.name;
